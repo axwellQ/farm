@@ -1,0 +1,45 @@
+﻿<Window x:Class="Kursferm.AddEditOrderWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление / Редактирование заказа" Height="600" Width="700" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="\Image\e6gt28944l.png">
+    <Border Background="#FAFAFA" Padding="30">
+        <StackPanel>
+            <TextBlock Text="Добавление / Редактирование заказа"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"
+                       HorizontalAlignment="Center"/>
+
+            <UniformGrid Columns="2" Rows="5" Margin="0,0,0,10" Height="412">
+                <StackPanel>
+                    <Label Content="ID культуры"/>
+                    <TextBox x:Name="CropIdTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Дата заказа"/>
+                    <DatePicker x:Name="OrderDatePicker"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Количество"/>
+                    <TextBox x:Name="QuantityTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Имя заказчика"/>
+                    <TextBox x:Name="CustomerNameTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Дата доставки"/>
+                    <DatePicker x:Name="DeliveryDatePicker"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Статус"/>
+                    <ComboBox x:Name="OrderStatusComboBox"/>
+                </StackPanel>
+            </UniformGrid>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Width="150">
+                <Button Content="Сохранить" Click="SaveOrderButton_Click" Margin="0,10,10,0"/>
+                <Button Content="Отмена" Click="Close" Margin="0,10,0,0" Width="65"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

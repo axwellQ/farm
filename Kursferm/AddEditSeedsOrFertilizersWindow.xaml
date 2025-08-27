@@ -1,0 +1,33 @@
+﻿<Window x:Class="Kursferm.AddEditSeedsOrFertilizersWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление/Редактирование семян и удобрений" Height="450" Width="800"  Icon="\Image\e6gt28944l.png">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Label Grid.Row="0" Content="Добавление/Редактирование семян и удобрений" FontSize="24" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+
+        <!-- Форма для ввода данных -->
+        <StackPanel Grid.Row="1" Orientation="Vertical" Margin="10">
+            <TextBlock Text="Название"/>
+            <TextBox Name="NameTextBox"  Margin="5"/>
+            <ComboBox Name="TypeComboBox" ItemsSource="{Binding Types}" SelectedValuePath="Content" Margin="5"/>
+            <TextBlock Text="Количество"/>
+            <TextBox Name="QuantityTextBox"  Margin="5"/>
+            <DatePicker Name="DeliveryDateDatePicker" Margin="5"/>
+            <TextBlock Text="Примечания"/>
+            <TextBox Name="NotesTextBox"  Margin="5"/>
+        </StackPanel>
+
+        <!-- Панель кнопок -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button Content="Сохранить" Click="Save_Click" Margin="5"/>
+            <Button Content="Отмена" Click="Cancel_Click" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>

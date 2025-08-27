@@ -1,0 +1,27 @@
+﻿<Window x:Class="Kursferm.AgronomistWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Агроном" Height="600" Width="1243"  Icon="\Image\e6gt28944l.png">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Label Grid.Row="0" Content="Список культур" FontSize="24" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+
+        <!-- DataGrid для отображения данных о культурах -->
+        <DataGrid x:Name="CropsDataGrid" AutoGenerateColumns="True" Grid.Row="1" Margin="10" IsReadOnly="True"/>
+        <!-- Панель кнопок -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Left" Margin="122,10,0,10" Width="1111">
+            <Button Content="Добавить культуру" Click="AddCrop_Click" Margin="5"/>
+            <Button Content="Редактировать выбранную культуру" Click="EditCrop_Click" Margin="5"/>
+            <Button Content="Удалить выбранную культуру" Click="DeleteCrop_Click" Margin="5"/>
+            <Button Content="Выбор семян и удобрений" Click="SelectSeedsAndFertilizers_Click" Margin="5"/>
+            <Button Content="Контроль за ростом" Click="MonitorGrowthAndDevelopment_Click" Margin="5"/>
+            <Button Content="Возврат в предыдущее окно" Click="BackButton_Click" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,49 @@
+﻿<Window x:Class="Kursferm.AddEditWorkerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление / Редактирование сотрудника" Height="600" Width="700" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="\Image\e6gt28944l.png">
+    <Border Background="#FAFAFA" Padding="30">
+        <StackPanel>
+            <TextBlock Text="Добавление / Редактирование сотрудника"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"
+                       HorizontalAlignment="Center"/>
+
+            <UniformGrid Columns="2" Rows="5" Margin="0,0,0,10" Height="409">
+                <StackPanel>
+                    <Label Content="Имя"/>
+                    <TextBox x:Name="NameTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Должность"/>
+                    <TextBox x:Name="PositionTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Возраст"/>
+                    <TextBox x:Name="AgeTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Зарплата"/>
+                    <TextBox x:Name="SalaryTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Описание задачи"/>
+                    <TextBox x:Name="TaskDescriptionTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Дата задачи"/>
+                    <DatePicker x:Name="TaskDatePicker"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Объём работ"/>
+                    <TextBox x:Name="WorkAmountTextBox"/>
+                </StackPanel>
+            </UniformGrid>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Width="151">
+                <Button Content="Сохранить" Click="SaveButton_Click" Margin="0,10,10,0"/>
+                <Button Content="Отмена" Click="Close" Margin="0,10,0,0" Width="65"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

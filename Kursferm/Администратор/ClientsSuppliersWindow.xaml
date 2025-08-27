@@ -1,0 +1,52 @@
+﻿<Window WindowStartupLocation="CenterScreen" x:Class="
+Kursferm.ClientsSuppliersWindow
+"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Kursferm"
+        mc:Ignorable="d"
+        Title="Клиенты\поставщики" Height="450" Width="800"
+        Icon="\Image\e6gt28944l.png">
+    <Grid>
+
+        <TabControl Margin="10">
+            <TabItem Header="Клиенты">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="89*"/>
+                        <ColumnDefinition Width="11*"/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="15*"/>
+                        <ColumnDefinition Width="658*"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Список клиентов" FontSize="20" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Top" Grid.Column="4" Margin="187,0,0,0"/>
+
+                    <DataGrid Name="ClientsDataGrid" AutoGenerateColumns="True" Margin="10,32,10,50" IsReadOnly="True" Grid.ColumnSpan="5"/>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom"  Width="585" Grid.Column="4">
+                        <Button Content="Добавить" Click="AddClient_Click" Height="30" Width="110"/>
+                        <Button Content="Изменить" Click="EditClient_Click" Height="30" Width="110"/>
+                        <Button Content="Удалить"  Click="DeleteClient_Click" Height="30" Width="110"/>
+                        <Button Content="Назад" Height="30" Width="110" Click="BackButton_Click"/>
+
+
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Поставщики">
+                <Grid>
+                    <TextBlock Text="Список поставщиков" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+
+                    <DataGrid Name="SuppliersDataGrid" AutoGenerateColumns="True" Margin="10,32,10,55" IsReadOnly="True"/>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="10">
+                        <Button Content="Добавить" Margin="5" Click="AddSupplier_Click"  Height="30" Width="113"/>
+                        <Button Content="Изменить" Margin="5" Click="EditSupplier_Click"  Height="30" Width="113"/>
+                        <Button Content="Удалить" Margin="5" Click="DeleteSupplier_Click"  Height="30" Width="113"/>
+                        <Button Content="Назад" Margin="5" Height="30" Width="113" Click="BackButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

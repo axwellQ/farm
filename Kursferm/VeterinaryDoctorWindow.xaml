@@ -1,0 +1,29 @@
+﻿<Window x:Class="Kursferm.VeterinaryDoctorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:Kursferm.Converters" 
+    Title="Ветеринарный врач" Height="600" Width="944" Icon="\Image\e6gt28944l.png">
+    <Grid Margin="10,0,0,0">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Label Grid.Row="0" Content="Список животных" FontSize="24" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+
+        <!-- DataGrid для отображения данных о животных -->
+        <DataGrid x:Name="AnimalsDataGrid" AutoGenerateColumns="True" Grid.Row="1" Margin="10" IsReadOnly="True"/>
+
+
+        <!-- Панель кнопок -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button Content="Добавить животное" Click="AddAnimal_Click" Margin="5"/>
+            <Button Content="Удалить выбранное животное" Click="DeleteAnimal_Click" Margin="5"/>
+            <Button Content="Диагностика и лечение" Click="DiagnosisAndTreatment_Click" Margin="5"/>
+            <Button Content="Проведение осмотра" Click="ConductExamination_Click" Margin="5"/>
+            <Button Content="Возврат в предыдущее окно" Click="BackButton_Click" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>

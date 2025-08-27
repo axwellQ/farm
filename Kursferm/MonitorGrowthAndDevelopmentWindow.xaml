@@ -1,0 +1,27 @@
+﻿<Window x:Class="Kursferm.MonitorGrowthAndDevelopmentWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Контроль за ростом и развитием культур" Height="450" Width="800"  Icon="\Image\e6gt28944l.png">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Label Grid.Row="0" Content="Контроль за ростом и развитием культур" FontSize="24" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+
+        <!-- DataGrid для отображения данных о контроле за ростом и развитием -->
+        <DataGrid x:Name="GrowthAndDevelopmentDataGrid" AutoGenerateColumns="True" Grid.Row="1" Margin="10" IsReadOnly="True"/>
+
+
+        <!-- Панель кнопок -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button Content="Добавить запись" Click="AddRecord_Click" Margin="5"/>
+            <Button Content="Редактировать выбранную запись" Click="EditSelected_Click" Margin="5"/>
+            <Button Content="Удалить выбранную запись" Click="DeleteSelected_Click" Margin="5"/>
+            <Button Content="Возврат в предыдущее окно" Click="BackButton_Click" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>

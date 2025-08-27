@@ -1,0 +1,50 @@
+﻿<Window x:Class="Kursferm.AddEditCropWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление / Редактирование урожая" Height="600" Width="700" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="\Image\e6gt28944l.png">
+    <Border Background="#FAFAFA" Padding="30">
+        <StackPanel Margin="0,0,0,-20">
+            <TextBlock Text="Добавление / Редактирование урожая"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"
+                       HorizontalAlignment="Center"/>
+
+            <UniformGrid Columns="2" Rows="5" Margin="0,0,0,10" Height="396">
+                <StackPanel>
+                    <Label Content="Название культуры"/>
+                    <TextBox x:Name="CropNameTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Площадь (га)"/>
+                    <TextBox x:Name="AreaTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Урожайность (ц/га)"/>
+                    <TextBox x:Name="YieldTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Дата посадки"/>
+                    <DatePicker x:Name="PlantingDatePicker"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Дата сбора"/>
+                    <DatePicker x:Name="HarvestDatePicker"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Стадия роста"/>
+                    <TextBox x:Name="GrowthStageTextBox"/>
+                </StackPanel>
+                <StackPanel>
+                    <Label Content="Примечания"/>
+                    <TextBox x:Name="NotesTextBox"/>
+                </StackPanel>
+
+            </UniformGrid>
+            <StackPanel Orientation="Horizontal" Height="63" Width="164">
+                <Button Content="Сохранить" Click="SaveCropButton_Click" Margin="0,10,10,0"/>
+                <Button Content="Отмена" Click="Close" Margin="0,10,0,0" Width="61"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

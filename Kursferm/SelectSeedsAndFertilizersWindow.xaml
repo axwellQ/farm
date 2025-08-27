@@ -1,0 +1,25 @@
+﻿<Window x:Class="Kursferm.SelectSeedsOrFertilizersWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Выбор семян или удобрений" Height="450" Width="800" Icon="\Image\e6gt28944l.png">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Label Grid.Row="0" Content="Выберите семена или удобрения" FontSize="24" HorizontalAlignment="Center" Margin="0,10,0,10"/>
+
+        <!-- DataGrid для отображения семян и удобрений -->
+        <DataGrid x:Name="SeedsOrFertilizersDataGrid" AutoGenerateColumns="True" Grid.Row="1" Margin="10" IsReadOnly="True"/>
+
+
+        <!-- Панель кнопок -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button Content="Сохранить" Click="Save_Click" Margin="5"/>
+            <Button Content="Отмена" Click="Cancel_Click" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>
